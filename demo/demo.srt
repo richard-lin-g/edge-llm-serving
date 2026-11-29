@@ -1,0 +1,65 @@
+1
+00:00:02,000 --> 00:00:22,470
+This is not a chatbot. It is a grounded fault-diagnosis
+service for industrial air compressors. Left: a field symptom.
+Middle: the answer, streamed token by token. Right: the
+evidence behind every sentence. Twenty-two fault codes in the
+table, and the model may only answer from what the retriever
+hands it.
+
+2
+00:00:23,570 --> 00:00:47,280
+I start with the first scenario: unit one tripped, exhaust
+temperature one hundred and six degrees. Look at the right
+panel before the answer even begins. The retriever has already
+picked three entries out of twenty-two, and the top one, F
+three oh one, scored seventy-three point six. Only those three
+go into the prompt, about eleven hundred tokens, not the whole
+table.
+
+3
+00:00:48,380 --> 00:01:20,850
+The answer comes back in five fixed sections: conclusion,
+evidence, check order, actions, and safety. This is a second
+case, a touchscreen whose values jump between point two and
+one point two megapascals. Same five sections, same latency:
+about three seconds on this laptop. The same six-scenario
+suite on a two-core CPU box runs sixty-nine to eighty-seven
+seconds per answer. Twenty-six to twenty-nine times apart, and
+that gap is memory bandwidth, not compute.
+
+4
+00:01:21,960 --> 00:01:49,390
+Then a checker re-reads the answer, in code. Four machine
+rules: every quoted code must exist in the table; at least
+four of the five sections; at least three check steps; and for
+any trip-level fault, a safety keyword. Here: five of five
+sections, three steps, zero fabricated codes. Pass or fail is
+computed, not judged by me, and every run lands in a CSV file
+in the repository.
+
+5
+00:01:50,490 --> 00:02:16,670
+Now the counter-example, and it is the most important part. I
+ask about F nine nine nine, a code that does not exist. Zero
+tokens are generated: a guard catches it at the entrance and
+returns a fixed script in under a second. My first version had
+no guard, and it invented a cause and told the technician to
+replace the main motor, very confidently. That is why the
+guarantee lives in code, not in the prompt.
+
+6
+00:02:17,770 --> 00:02:36,990
+The whole path is four steps: admission control, retrieval,
+injection, and output validation. The model writes the
+wording; the code owns the guarantees. And the same table, the
+same prompt and the same six scenarios were run on all three
+machines. The only thing that changed was the hardware.
+
+7
+00:02:38,100 --> 00:02:56,770
+Two honest limits to finish. The code table is self-authored,
+so it proves the pipeline, not that I know this machine. And
+retrieval is word matching, so slang would miss. Both are in
+the limitations section of the README, not hidden. That is the
+demo: less magic, more checking. Thanks for watching.

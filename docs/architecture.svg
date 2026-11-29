@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="770" viewBox="0 0 1280 770" font-family="'Microsoft YaHei','Segoe UI',Arial,sans-serif">
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3da9fc"/></marker>
+<marker id="arG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4ecc8b"/></marker>
+</defs>
+<rect x="0" y="0" width="1280" height="770" fill="#0d1117"/>
+<text x="40" y="50" fill="#d6dee8" font-size="26" font-weight="700" text-anchor="start">EdgeServe · 工业边缘大模型推理服务</text>
+<text x="40" y="80" fill="#8b9bb0" font-size="14" font-weight="400" text-anchor="start">一次问诊的四步：检索注入 → 强约束生成 → 出口校验；码表外的码在入口被拦下，不进模型。</text>
+<rect x="40" y="120" width="200" height="140" rx="10" fill="#141b24" stroke="#22303f"/>
+<text x="60" y="152" fill="#d6dee8" font-size="15" font-weight="700" text-anchor="start">现场工程师</text>
+<text x="60" y="180" fill="#8b9bb0" font-size="12" font-weight="400" text-anchor="start">浏览器 · 单页三栏</text>
+<text x="60" y="200" fill="#8b9bb0" font-size="12" font-weight="400" text-anchor="start">CLI · demo_cli.py</text>
+<text x="60" y="230" fill="#3da9fc" font-size="12" font-weight="400" text-anchor="start">POST /api/diagnose</text>
+<text x="60" y="248" fill="#3da9fc" font-size="12" font-weight="400" text-anchor="start">SSE 逐字流式</text>
+<line x1="244" y1="190" x2="296" y2="190" stroke="#3da9fc" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="300" y="100" width="470" height="350" rx="10" fill="#141b24" stroke="#22303f"/>
+<text x="320" y="130" fill="#d6dee8" font-size="15" font-weight="700" text-anchor="start">FastAPI 应用层</text>
+<text x="468" y="130" fill="#8b9bb0" font-size="11" font-weight="400" text-anchor="start">server.py + kb.py ≈260 行 · 无向量库</text>
+<rect x="320" y="146" width="430" height="62" rx="8" fill="#101823" stroke="#4a2222"/>
+<text x="336" y="168" fill="#f06b6b" font-size="13" font-weight="700" text-anchor="start">① 准入拦截  foreign_codes()</text>
+<text x="336" y="188" fill="#c9d4e2" font-size="12" font-weight="400" text-anchor="start">问题里出现表外码（F999 / E-88）→ 不调模型，直接返回固定话术</text>
+<rect x="320" y="216" width="430" height="62" rx="8" fill="#101823" stroke="#2b3d52"/>
+<text x="336" y="238" fill="#3da9fc" font-size="13" font-weight="700" text-anchor="start">② 检索  retrieve()</text>
+<text x="336" y="258" fill="#c9d4e2" font-size="12" font-weight="400" text-anchor="start">中文 2/3-gram 打分，取 top-3；分数可打印（S1 = 73.6）</text>
+<rect x="320" y="286" width="430" height="62" rx="8" fill="#101823" stroke="#2b3d52"/>
+<text x="336" y="308" fill="#3da9fc" font-size="13" font-weight="700" text-anchor="start">③ 只注入命中的 3 条条目</text>
+<text x="336" y="328" fill="#c9d4e2" font-size="12" font-weight="400" text-anchor="start">system prompt 约 1100 token；22 条全表约 4000 token，TTFT 会翻倍</text>
+<rect x="320" y="356" width="430" height="74" rx="8" fill="#101823" stroke="#2b3d52"/>
+<text x="336" y="378" fill="#4ecc8b" font-size="13" font-weight="700" text-anchor="start">④ 出口校验  check_output()</text>
+<text x="336" y="398" fill="#c9d4e2" font-size="12" font-weight="400" text-anchor="start">四条机器判定：越界码 / 五段 / 步骤≥3 / 停机级安全红线</text>
+<text x="336" y="418" fill="#8b9bb0" font-size="11" font-weight="400" text-anchor="start">判定回读给前端，绿勾才算可信 —— 不靠模型自觉</text>
+<rect x="830" y="120" width="300" height="130" rx="10" fill="#141b24" stroke="#22303f"/>
+<text x="850" y="150" fill="#d6dee8" font-size="15" font-weight="700" text-anchor="start">llama-server</text>
+<text x="850" y="176" fill="#8b9bb0" font-size="12" font-weight="400" text-anchor="start">Qwen2.5-3B-Instruct Q4_K_M</text>
+<text x="850" y="198" fill="#8b9bb0" font-size="12" font-weight="400" text-anchor="start">-c 2048 · -t 8 · -ngl 99</text>
+<text x="850" y="228" fill="#4ecc8b" font-size="12" font-weight="400" text-anchor="start">4060：84.2 t/s ｜ T600：39.3 t/s</text>
+<line x1="774" y1="170" x2="824" y2="170" stroke="#3da9fc" stroke-width="2" marker-end="url(#ar)"/>
+<text x="742" y="160" fill="#3da9fc" font-size="10" font-weight="400" text-anchor="start">prompt</text>
+<line x1="824" y1="208" x2="776" y2="214" stroke="#4ecc8b" stroke-width="2" marker-end="url(#arG)"/>
+<rect x="830" y="290" width="300" height="110" rx="10" fill="#141b24" stroke="#22303f"/>
+<text x="850" y="320" fill="#d6dee8" font-size="15" font-weight="700" text-anchor="start">data/fault_codes.json</text>
+<text x="850" y="346" fill="#8b9bb0" font-size="12" font-weight="400" text-anchor="start">22 条自编码表 · 电气/机组/油路/控制/维护</text>
+<text x="850" y="368" fill="#8b9bb0" font-size="12" font-weight="400" text-anchor="start">字段同构真实厂商码表，不引用标准原文</text>
+<line x1="824" y1="330" x2="776" y2="330" stroke="#3da9fc" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="830" y="430" width="300" height="90" rx="10" fill="#141b24" stroke="#4a2222"/>
+<text x="850" y="460" fill="#f06b6b" font-size="15" font-weight="700" text-anchor="start">表外码：0 token 返回</text>
+<text x="850" y="484" fill="#d6dee8" font-size="12" font-weight="400" text-anchor="start">0.0 s（CPU）/ 0.02 s（4060）</text>
+<text x="850" y="504" fill="#8b9bb0" font-size="11" font-weight="400" text-anchor="start">第一版没这层，模型编了 F999 并让换主电机</text>
+<text x="40" y="508" fill="#f0b34a" font-size="13" font-weight="700" text-anchor="start">同一份码表 · 同一份提示词 v2 · 同一组 6 个场景 —— 换的只有机器</text>
+<rect x="40" y="535" width="380" height="185" rx="10" fill="#141b24" stroke="#2b3d52"/>
+<text x="60" y="567" fill="#d6dee8" font-size="15" font-weight="700" text-anchor="start">云主机 2 核 / 3 GB / 无 GPU</text>
+<text x="60" y="599" fill="#c9d4e2" font-size="12" font-weight="400" text-anchor="start">3B Q4_K_M 纯 CPU：9.7 t/s（-t 2）</text>
+<text x="60" y="625" fill="#c9d4e2" font-size="12" font-weight="400" text-anchor="start">问诊单条：69–87 s</text>
+<text x="60" y="651" fill="#c9d4e2" font-size="12" font-weight="400" text-anchor="start">6/6 PASS，越界码 0</text>
+<rect x="450" y="535" width="380" height="185" rx="10" fill="#141b24" stroke="#2b3d52"/>
+<text x="470" y="567" fill="#d6dee8" font-size="15" font-weight="700" text-anchor="start">台式机 T600 4 GB</text>
+<text x="470" y="599" fill="#c9d4e2" font-size="12" font-weight="400" text-anchor="start">3B Q4_K_M GPU：39.33 t/s（-ngl 36）</text>
+<text x="470" y="625" fill="#c9d4e2" font-size="12" font-weight="400" text-anchor="start">显存峰值 2699 MiB（Q4_K_M）</text>
+<text x="470" y="651" fill="#c9d4e2" font-size="12" font-weight="400" text-anchor="start">量化三档 + 并发 1–16 的实测机</text>
+<rect x="860" y="535" width="380" height="185" rx="10" fill="#141b24" stroke="#255a3c"/>
+<text x="880" y="567" fill="#d6dee8" font-size="15" font-weight="700" text-anchor="start">笔记本 RTX 4060 8 GB</text>
+<text x="880" y="599" fill="#c9d4e2" font-size="12" font-weight="400" text-anchor="start">3B Q4_K_M GPU：84.2 t/s（-ngl 99）</text>
+<text x="880" y="625" fill="#c9d4e2" font-size="12" font-weight="400" text-anchor="start">问诊单条 1.87–3.31 s，显存 3082/8188 MiB</text>
+<text x="880" y="651" fill="#c9d4e2" font-size="12" font-weight="400" text-anchor="start">6/6 PASS，比 2 核 CPU 快 26–29 倍</text>
+<text x="40" y="744" fill="#8b9bb0" font-size="11" font-weight="400" text-anchor="start">D16 定稿 · 数字来源 docs/log/d1.md…d15.md 与 results/ 原始 CSV；未取得的项写“未实测”，不拼表。</text>
+</svg>

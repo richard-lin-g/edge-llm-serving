@@ -1,0 +1,10 @@
+[1/2] starting llama-server :18080  (ctx=2048 threads=8 ngl=99)
+  ready after 2s
+[2/2] starting FastAPI -> http://127.0.0.1:18081
+INFO:     127.0.0.1:57826 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57829 - "POST /api/diagnose_once HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50062 - "POST /api/diagnose_once HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61958 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52883 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52883 - "GET /api/scenarios HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52883 - "GET /favicon.ico HTTP/1.1" 404 Not Found

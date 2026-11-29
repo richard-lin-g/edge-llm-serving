@@ -1,0 +1,8 @@
+S1 PASS cited=F301               sec=5 steps=4 82.9s 
+S2 PASS cited=F401               sec=5 steps=3 61.4s 
+S3 PASS cited=F204               sec=5 steps=3 73.5s 
+S4 PASS cited=F402               sec=5 steps=3 65.9s 
+S5 PASS cited=F101               sec=5 steps=3 72.3s 
+S6 PASS cited=F999               sec=5 steps=3 0.0s 
+
+6/6 PASS  ->  /home/user/Doubao/chats/38457254392873730/D15_业务演示/results/d15_eval.csv

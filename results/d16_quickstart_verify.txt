@@ -1,0 +1,8 @@
+# D16 quickstart verify  2026-11-29T18:37:26
+[run] powershell -ExecutionPolicy Bypass -File scripts\run_demo_win.ps1
+[run] wrapper pid=26304
+[ready] app+llama up after 7.4s  model=qwen2.5-3b-instruct-q4_k_m entries=22
+[answer] 2.90s  hits=F301:64.6,F403:8,F102:3.5  guard=False
+[check] fabricated=0 sections=5/5 steps=3 safety=断电/泄压 cited=F301 chars=262
+[verdict] PASS - a stranger can run it with one command
+[total] start -> first answer 10.4s

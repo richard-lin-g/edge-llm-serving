@@ -1,0 +1,382 @@
+data: {"type": "hits", "guard": false, "foreign": [], "codes": ["F402", "F303", "F305"], "scores": [31.0, 7.6, 6.5], "entries": [{"code": "F402", "title": "最小压力阀泄漏", "severity": "报警", "tag": "机组", "symptoms": ["停机后压力掉得很快（10 min 掉 >0.3 MPa）", "机底有油迹", "频繁加载"]}, {"code": "F303", "title": "加载后压力建立缓慢", "severity": "报警", "tag": "机组", "symptoms": ["加载 30 s 压力仍上不去", "空载电流正常但无压力上升", "管网用气量大时更明显"]}, {"code": "F305", "title": "油位低", "severity": "停机", "tag": "油路", "symptoms": ["油位镜看不到油位", "油压波动并低报", "机体温度快速上升"]}]}
+
+data: {"type": "delta", "t": "【"}
+
+data: {"type": "delta", "t": "结论"}
+
+data: {"type": "delta", "t": "】"}
+
+data: {"type": "delta", "t": "【"}
+
+data: {"type": "delta", "t": "F"}
+
+data: {"type": "delta", "t": "4"}
+
+data: {"type": "delta", "t": "0"}
+
+data: {"type": "delta", "t": "2"}
+
+data: {"type": "delta", "t": "】"}
+
+data: {"type": "delta", "t": "最小"}
+
+data: {"type": "delta", "t": "压力"}
+
+data: {"type": "delta", "t": "阀"}
+
+data: {"type": "delta", "t": "泄漏"}
+
+data: {"type": "delta", "t": "。\n"}
+
+data: {"type": "delta", "t": "【"}
+
+data: {"type": "delta", "t": "判断"}
+
+data: {"type": "delta", "t": "依据"}
+
+data: {"type": "delta", "t": "】"}
+
+data: {"type": "delta", "t": "停"}
+
+data: {"type": "delta", "t": "机"}
+
+data: {"type": "delta", "t": "后"}
+
+data: {"type": "delta", "t": "压力"}
+
+data: {"type": "delta", "t": "掉"}
+
+data: {"type": "delta", "t": "得"}
+
+data: {"type": "delta", "t": "快"}
+
+data: {"type": "delta", "t": "（"}
+
+data: {"type": "delta", "t": "1"}
+
+data: {"type": "delta", "t": "0"}
+
+data: {"type": "delta", "t": " min"}
+
+data: {"type": "delta", "t": " 掉"}
+
+data: {"type": "delta", "t": " >"}
+
+data: {"type": "delta", "t": "0"}
+
+data: {"type": "delta", "t": "."}
+
+data: {"type": "delta", "t": "3"}
+
+data: {"type": "delta", "t": " MP"}
+
+data: {"type": "delta", "t": "a"}
+
+data: {"type": "delta", "t": "）"}
+
+data: {"type": "delta", "t": "；"}
+
+data: {"type": "delta", "t": "机"}
+
+data: {"type": "delta", "t": "底"}
+
+data: {"type": "delta", "t": "有"}
+
+data: {"type": "delta", "t": "油"}
+
+data: {"type": "delta", "t": "迹"}
+
+data: {"type": "delta", "t": "；"}
+
+data: {"type": "delta", "t": "频繁"}
+
+data: {"type": "delta", "t": "加载"}
+
+data: {"type": "delta", "t": "，"}
+
+data: {"type": "delta", "t": "与"}
+
+data: {"type": "delta", "t": " F"}
+
+data: {"type": "delta", "t": "4"}
+
+data: {"type": "delta", "t": "0"}
+
+data: {"type": "delta", "t": "2"}
+
+data: {"type": "delta", "t": " 症"}
+
+data: {"type": "delta", "t": "状"}
+
+data: {"type": "delta", "t": "一致"}
+
+data: {"type": "delta", "t": "。\n"}
+
+data: {"type": "delta", "t": "【"}
+
+data: {"type": "delta", "t": "检查"}
+
+data: {"type": "delta", "t": "顺序"}
+
+data: {"type": "delta", "t": "】"}
+
+data: {"type": "delta", "t": "1"}
+
+data: {"type": "delta", "t": ")"}
+
+data: {"type": "delta", "t": " 停"}
+
+data: {"type": "delta", "t": "机"}
+
+data: {"type": "delta", "t": "保"}
+
+data: {"type": "delta", "t": "压"}
+
+data: {"type": "delta", "t": "，"}
+
+data: {"type": "delta", "t": "记录"}
+
+data: {"type": "delta", "t": " "}
+
+data: {"type": "delta", "t": "1"}
+
+data: {"type": "delta", "t": "0"}
+
+data: {"type": "delta", "t": " min"}
+
+data: {"type": "delta", "t": " 压"}
+
+data: {"type": "delta", "t": "力"}
+
+data: {"type": "delta", "t": "下降"}
+
+data: {"type": "delta", "t": "值"}
+
+data: {"type": "delta", "t": "→"}
+
+data: {"type": "delta", "t": "下降"}
+
+data: {"type": "delta", "t": " <"}
+
+data: {"type": "delta", "t": "0"}
+
+data: {"type": "delta", "t": "."}
+
+data: {"type": "delta", "t": "0"}
+
+data: {"type": "delta", "t": "5"}
+
+data: {"type": "delta", "t": " MP"}
+
+data: {"type": "delta", "t": "a"}
+
+data: {"type": "delta", "t": "；"}
+
+data: {"type": "delta", "t": "2"}
+
+data: {"type": "delta", "t": ")"}
+
+data: {"type": "delta", "t": " 拆"}
+
+data: {"type": "delta", "t": "检"}
+
+data: {"type": "delta", "t": "阀"}
+
+data: {"type": "delta", "t": "座"}
+
+data: {"type": "delta", "t": "密封"}
+
+data: {"type": "delta", "t": "面"}
+
+data: {"type": "delta", "t": "与"}
+
+data: {"type": "delta", "t": "弹簧"}
+
+data: {"type": "delta", "t": "→"}
+
+data: {"type": "delta", "t": "密封"}
+
+data: {"type": "delta", "t": "面"}
+
+data: {"type": "delta", "t": "平整"}
+
+data: {"type": "delta", "t": "无"}
+
+data: {"type": "delta", "t": "沟"}
+
+data: {"type": "delta", "t": "槽"}
+
+data: {"type": "delta", "t": "；"}
+
+data: {"type": "delta", "t": "3"}
+
+data: {"type": "delta", "t": ")"}
+
+data: {"type": "delta", "t": " 关"}
+
+data: {"type": "delta", "t": "出口"}
+
+data: {"type": "delta", "t": "阀"}
+
+data: {"type": "delta", "t": "做"}
+
+data: {"type": "delta", "t": "机"}
+
+data: {"type": "delta", "t": "内"}
+
+data: {"type": "delta", "t": "保"}
+
+data: {"type": "delta", "t": "压"}
+
+data: {"type": "delta", "t": "，"}
+
+data: {"type": "delta", "t": "区分"}
+
+data: {"type": "delta", "t": "内"}
+
+data: {"type": "delta", "t": "漏"}
+
+data: {"type": "delta", "t": "/"}
+
+data: {"type": "delta", "t": "外"}
+
+data: {"type": "delta", "t": "漏"}
+
+data: {"type": "delta", "t": "→"}
+
+data: {"type": "delta", "t": "机"}
+
+data: {"type": "delta", "t": "内"}
+
+data: {"type": "delta", "t": "不"}
+
+data: {"type": "delta", "t": "掉"}
+
+data: {"type": "delta", "t": "压"}
+
+data: {"type": "delta", "t": "则"}
+
+data: {"type": "delta", "t": "问题"}
+
+data: {"type": "delta", "t": "在"}
+
+data: {"type": "delta", "t": "管网"}
+
+data: {"type": "delta", "t": "侧"}
+
+data: {"type": "delta", "t": "。\n"}
+
+data: {"type": "delta", "t": "【"}
+
+data: {"type": "delta", "t": "处置"}
+
+data: {"type": "delta", "t": "建议"}
+
+data: {"type": "delta", "t": "】"}
+
+data: {"type": "delta", "t": "清理"}
+
+data: {"type": "delta", "t": "/"}
+
+data: {"type": "delta", "t": "更换"}
+
+data: {"type": "delta", "t": "阀"}
+
+data: {"type": "delta", "t": "座"}
+
+data: {"type": "delta", "t": "与"}
+
+data: {"type": "delta", "t": "密封"}
+
+data: {"type": "delta", "t": "件"}
+
+data: {"type": "delta", "t": "；"}
+
+data: {"type": "delta", "t": "更换"}
+
+data: {"type": "delta", "t": "弹簧"}
+
+data: {"type": "delta", "t": "并"}
+
+data: {"type": "delta", "t": "按"}
+
+data: {"type": "delta", "t": "开启"}
+
+data: {"type": "delta", "t": "压力"}
+
+data: {"type": "delta", "t": "复"}
+
+data: {"type": "delta", "t": "校"}
+
+data: {"type": "delta", "t": "；"}
+
+data: {"type": "delta", "t": "阀"}
+
+data: {"type": "delta", "t": "体"}
+
+data: {"type": "delta", "t": "裂"}
+
+data: {"type": "delta", "t": "纹"}
+
+data: {"type": "delta", "t": "则"}
+
+data: {"type": "delta", "t": "整体"}
+
+data: {"type": "delta", "t": "更换"}
+
+data: {"type": "delta", "t": "。\n"}
+
+data: {"type": "delta", "t": "【"}
+
+data: {"type": "delta", "t": "安全"}
+
+data: {"type": "delta", "t": "提示"}
+
+data: {"type": "delta", "t": "】"}
+
+data: {"type": "delta", "t": "保"}
+
+data: {"type": "delta", "t": "压试"}
+
+data: {"type": "delta", "t": "验"}
+
+data: {"type": "delta", "t": "必须"}
+
+data: {"type": "delta", "t": "装"}
+
+data: {"type": "delta", "t": "校"}
+
+data: {"type": "delta", "t": "验"}
+
+data: {"type": "delta", "t": "过的"}
+
+data: {"type": "delta", "t": "压力"}
+
+data: {"type": "delta", "t": "表"}
+
+data: {"type": "delta", "t": "；"}
+
+data: {"type": "delta", "t": "拆"}
+
+data: {"type": "delta", "t": "阀"}
+
+data: {"type": "delta", "t": "前"}
+
+data: {"type": "delta", "t": "泄"}
+
+data: {"type": "delta", "t": "压"}
+
+data: {"type": "delta", "t": "至"}
+
+data: {"type": "delta", "t": "零"}
+
+data: {"type": "delta", "t": "并"}
+
+data: {"type": "delta", "t": "确认"}
+
+data: {"type": "delta", "t": "。"}
+
+data: {"type": "check", "text": "【结论】【F402】最小压力阀泄漏。\n【判断依据】停机后压力掉得快（10 min 掉 >0.3 MPa）；机底有油迹；频繁加载，与 F402 症状一致。\n【检查顺序】1) 停机保压，记录 10 min 压力下降值→下降 <0.05 MPa；2) 拆检阀座密封面与弹簧→密封面平整无沟槽；3) 关出口阀做机内保压，区分内漏/外漏→机内不掉压则问题在管网侧。\n【处置建议】清理/更换阀座与密封件；更换弹簧并按开启压力复校；阀体裂纹则整体更换。\n【安全提示】保压试验必须装校验过的压力表；拆阀前泄压至零并确认。", "result": {"cited": ["F402"], "fabricated": [], "quoted_unknown": [], "sections": {"结论": true, "判断依据": true, "检查顺序": true, "处置建议": true, "安全提示": true}, "sections_hit": 5, "steps": 3, "safety_kw": ["泄压"], "len": 252, "ok": true}}
+
+data: [DONE]
+
