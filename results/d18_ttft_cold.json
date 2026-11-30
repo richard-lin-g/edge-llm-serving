@@ -1,0 +1,26 @@
+{
+  "nonce": "7f3a",
+  "prompt_chars": 37,
+  "rows": [
+    {
+      "run": 1,
+      "ttft_s": 0.59,
+      "total_s": 3.16,
+      "delta_events": 220
+    },
+    {
+      "run": 2,
+      "ttft_s": 0.05,
+      "total_s": 2.65,
+      "delta_events": 216
+    },
+    {
+      "run": 3,
+      "ttft_s": 0.05,
+      "total_s": 2.25,
+      "delta_events": 193
+    }
+  ],
+  "ttft_median_s": 0.05,
+  "total_median_s": 2.65
+}

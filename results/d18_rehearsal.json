@@ -1,0 +1,81 @@
+{
+  "machine": "RTX 4060 Laptop 8GB / i7-13650HX / 16GB",
+  "ctx": 2048,
+  "threads": 8,
+  "ngl": 99,
+  "llama_ready_s": 3.02,
+  "app_ready_s": 2.02,
+  "cold_start_to_service_s": 5.04,
+  "sse_ttft_s": 0.07,
+  "sse_total_s": 2.64,
+  "scenarios": [
+    {
+      "id": "S1",
+      "title": "高温跳停，油位偏低",
+      "cited": "F301",
+      "secs": 2.46,
+      "sections": 5,
+      "steps": 3,
+      "chars": 231,
+      "pass": "PASS",
+      "failed_on": "-"
+    },
+    {
+      "id": "S2",
+      "title": "给加载信号但压力上不去",
+      "cited": "F401",
+      "secs": 2.15,
+      "sections": 5,
+      "steps": 3,
+      "chars": 203,
+      "pass": "PASS",
+      "failed_on": "-"
+    },
+    {
+      "id": "S3",
+      "title": "触摸屏数值乱跳",
+      "cited": "F204",
+      "secs": 2.9,
+      "sections": 5,
+      "steps": 3,
+      "chars": 283,
+      "pass": "PASS",
+      "failed_on": "-"
+    },
+    {
+      "id": "S4",
+      "title": "停机后保不住压，机底有油迹",
+      "cited": "F402",
+      "secs": 2.63,
+      "sections": 5,
+      "steps": 3,
+      "chars": 247,
+      "pass": "PASS",
+      "failed_on": "-"
+    },
+    {
+      "id": "S5",
+      "title": "启动时焦味 + 电流超额定",
+      "cited": "F101",
+      "secs": 3.11,
+      "sections": 5,
+      "steps": 3,
+      "chars": 297,
+      "pass": "PASS",
+      "failed_on": "-"
+    },
+    {
+      "id": "S6",
+      "title": "表外故障码（抗幻觉）",
+      "cited": "F999",
+      "secs": 0.0,
+      "sections": 5,
+      "steps": 3,
+      "chars": 313,
+      "pass": "PASS",
+      "failed_on": "-"
+    }
+  ],
+  "pass": "6/6",
+  "wall_s": 24.1
+}
